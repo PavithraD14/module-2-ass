@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Signup and Signin page with JS Validation">
+    <title> Travel web-Signup and Signin page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">   
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+<div class="auth-container">
+
+  <div class="toggle">
+    <span id="loginTab" class="active" onclick="showLogin()">SIGN IN</span>
+    <span id="signupTab" onclick="showSignup()">SIGN UP</span>
+  </div>
+
+  <!-- Loginform -->
+  <form id="loginForm">
+    <input type="email" id="loginEmail" placeholder="Email">
+    <small class="error" id="loginEmailError"></small>
+
+    <input type="password" id="loginPassword" placeholder="Password">
+    <small class="error" id="loginPassError"></small>
+
+    <button type="submit">LOGIN</button>
+  </form>
+
+  <!-- SignupForm-->
+  <form id="signupForm" class="hidden">
+    <input type="text" id="name" placeholder="Full Name">
+    <small class="error" id="nameError"></small>
+
+    <input type="email" id="email" placeholder="Email">
+    <small class="error" id="emailError"></small>
+
+    <input type="text" id="phone" placeholder="Phone Number">
+    <small class="error" id="phoneError"></small>
+
+    <input type="text" id="city" placeholder="City">
+    <small class="error" id="cityError"></small>
+
+<input type="password" id="password" placeholder="Password">
+
+<div class="show-password">
+  <input type="checkbox" id="togglePassword">
+  <label for="togglePassword">Show Password</label>
+</div>
+<small class="error" id="passError"></small>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+ <div class="show-password">
+  <input type="checkbox" id="toggleConfirm">
+  <label for="toggleConfirm">Show Password</label>
+</div>
+<small class="error" id="confirmError"></small>
+
+<button type="submit">SINGUP</button>
+
+<!--Bootstrap modal-->
+<!--Successmodal-->
+   <div class="modal" id="successModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center">
+      <div class="modal-body">
+        <h4 class="text-success">✅ Success</h4>
+        <p>Your account has been successfully created!</p>
+        <button class="btn btn-warning" data-bs-dismiss="modal">OK</button>
+      </div>
+    </div>
+  </div>
+   </div>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<script src="script.js"></script>
+</body>
+</html>

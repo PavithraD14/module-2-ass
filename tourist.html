@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TravelEase, home page">
+    <title>Travel Web Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+   
+<body>
+    <!-- navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light py-3 fixed-top">
+        <div class="container">
+
+           <a class="navbar-brand text-dark fw-bold fs-5" href="tourist.html">  TravelEase </a>
+
+
+     <button data-bs-toggle="collapse" data-bs-target="#navbarMenu" class="navbar-toggler"> <span class="navbar-toggler-icon"></span></button>
+
+     <div class="collapse navbar-collapse justify-content-end" id="navbarMenu">
+           <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link text-dark fw-bold"  href="#Home">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-dark fw-bold" href="Destination.html">Destination</a></li>
+                <li class="nav-item"><a class="nav-link text-dark fw-bold" href="#Features">Features</a></li>
+                <li class="nav-item"><a class="nav-link text-dark fw-bold" href="contact.html">Contact us</a></li>
+                <li class="nav-item"><a class="nav-link text-dark fw-bold" href="javascript:void(0)" onclick="logout()">Logout</a></li>
+
+            </ul>
+        </div>
+        </div> 
+    </nav>
+
+
+<!--logoutmodal-->
+  <div class="modal" id="logoutModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center">
+      <div class="modal-body">
+        <h4 class="text-warning">⏳ Logging out</h4>
+        <p>Please wait...</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!---Hero section--->
+<section id="Home">
+ <div class="hero-section  d-flex  align-items-center">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6"></div>
+  <div class="col-md-6 text-md-end text-center">
+    <h1 class="display-3 text-light">Travel Smarter. Travel Better. </h1>
+
+     <p class="lead text-light"> Experience the World Like Never Before.</p>
+      <a href="Destination.html" class="btn btn-primary text-light">Start Your Journey</a>
+  </div>
+</div>
+    </section>
+
+<!---Tour Highlights--->
+
+  <div class="container my-5">
+    <h2 class="text-center">Tour Highlights</h2>
+    <p class="text-center align-items-center m-5 fs-5">A visual Journey Through Our Unforgettable Tours-Discover Stunning Destinations, Iconic Destination ,and Memorable Moments in the Canadian Rockies.</p>
+  </div>
+    <div class="mansory-layout">
+    <div class="item item-tall"> 
+      <img src="https://i.pinimg.com/1200x/15/b5/d5/15b5d500eafaa29269c35bd94c4c2ece.jpg" alt="Canadian Rockies" >
+    </div>
+
+    <div class="item item-medium">
+      <img src="https://i.pinimg.com/1200x/64/4b/09/644b09060c6f5a3a139100d7e55190e5.jpg" alt="Canadian Rockies" >
+    </div>
+
+    <div class="item item-small">
+      <img src="https://i.pinimg.com/1200x/5e/f5/52/5ef552143fd6dd47045265d2f23fe405.jpg" alt="Canadian Rockies" >
+    </div>
+
+    <div class="item item-tall">
+      <img src="https://i.pinimg.com/1200x/d3/f7/61/d3f761d970042a5f955f2d8650ab9472.jpg" alt="Canadian Rockies" > 
+    </div>
+
+    <div class="item item-medium">
+      <img src="https://i.pinimg.com/736x/d8/04/89/d804897bbae35cd7bd96ddc4a5d5ba26.jpg" alt="Canadian Rockies"> 
+    </div>
+
+    <div class="item item-small">
+      <img src="https://i.pinimg.com/736x/15/bb/b1/15bbb127f1db3211c9fda5a4d5cbcf55.jpg" alt="Canadian Rockies" > 
+    </div>
+</div>
+
+
+<section class="Assistance-section d-flex align-items-center justify-content-center text-center fs-5">
+  <div class="content">
+    <h2>Need Assistance?</h2>
+    <p>Need help? Call us or drop us a message. Our agents will be in touch shortly.</p>
+    <p>Contact us 📞 +66 82 519 2688 
+    <br>Follow us on Instagram <a href="https://www.instagram.com/"><i class="bi bi-instagram"></i></a></p>
+  </div>
+</section>
+
+
+<!---Features section--->
+<section id="Features">
+<div class="py-4 text-center bg-dark text-light">
+  <div class="container">
+
+    <h2 class="my-4">Why Choose Us?</h2>
+
+
+    <div class="row">
+      
+      <div class="col-md-4">
+        <h5>✈️ Easy Booking</h5>
+        <p>Our streamlined booking system is designed to help you book your trip quickly and easily. </p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>🌍 Global Destinations</h5>
+        <p>Explore a global destinations, from tropical beaches to vibrant cities and peaceful mountain escapes.</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>💰 Best Deals</h5>
+        <p>We offer affordable prices and exclusive offers. Our platform offers pricing on flights, hotels, and vacation packages.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+</section>
+
+<!---Footer section-->
+<footer class="bg-dark text-white pt-4 pb-3 border-top">
+        <div class="container text-center">
+            <p class="mb-0">TravelEase 2026. &copy; All rights reserved</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
+
+
